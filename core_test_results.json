@@ -1,0 +1,11 @@
+{
+  "core_init": true,
+  "core_state": true,
+  "core_status": true,
+  "core_activate": true,
+  "mission_access": true,
+  "intelligence_storage": true,
+  "action_history": true,
+  "ethical_framework": true,
+  "overall": true
+}

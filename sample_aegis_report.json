@@ -1,0 +1,36 @@
+{
+  "aegis_report": {
+    "agent_id": "AEGIS-WebScanner-001",
+    "mission_completed": true,
+    "execution_time": "2026-02-03T11:50:56.840336",
+    "final_status": {
+      "agent_id": "AEGIS-WebScanner-001",
+      "state": "reconnaissance",
+      "threat_level": "low",
+      "is_active": true,
+      "current_mission": null,
+      "intelligence_reports_count": 3,
+      "actions_executed": 0,
+      "ethical_violations": 0,
+      "uptime": -9.5367431640625e-07
+    }
+  },
+  "scan_summary": {
+    "target": "http://example.com",
+    "scan_type": "Autonomous Web Penetration Testing",
+    "total_vulnerabilities": 5,
+    "intelligence_gathered": 4,
+    "risk_assessment": "High"
+  },
+  "vulnerabilities": [
+    {
+      "type": "SQL Injection",
+      "severity": "High",
+      "description": "SQL injection vulnerability detected"
+    }
+  ],
+  "recommendations": [
+    "Implement input validation",
+    "Use prepared statements"
+  ]
+}

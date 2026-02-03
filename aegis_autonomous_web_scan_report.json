@@ -1,0 +1,157 @@
+{
+  "aegis_report": {
+    "agent_id": "AEGIS-WebScanner-001",
+    "mission_completed": true,
+    "execution_time": "2026-02-03T12:10:27.368474",
+    "final_status": {
+      "agent_id": "AEGIS-WebScanner-001",
+      "state": "reconnaissance",
+      "threat_level": "low",
+      "is_active": true,
+      "current_mission": null,
+      "intelligence_reports_count": 3,
+      "actions_executed": 0,
+      "ethical_violations": 0,
+      "uptime": -7.152557373046875e-07
+    }
+  },
+  "scan_summary": {
+    "target": "http://testphp.vulnweb.com",
+    "scan_type": "Autonomous Web Penetration Testing",
+    "total_vulnerabilities": 9,
+    "intelligence_gathered": 4,
+    "risk_assessment": "Critical"
+  },
+  "intelligence": {
+    "connectivity": {
+      "reachable": true,
+      "status_code": 200,
+      "headers": {
+        "Server": "nginx/1.19.0",
+        "Date": "Tue, 03 Feb 2026 12:10:18 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "X-Powered-By": "PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+        "Content-Encoding": "gzip"
+      },
+      "server": "nginx/1.19.0"
+    },
+    "endpoints": [
+      {
+        "url": "http://testphp.vulnweb.com/",
+        "endpoint": "/",
+        "status_code": 200,
+        "content_type": "text/html; charset=UTF-8"
+      },
+      {
+        "url": "http://testphp.vulnweb.com/index.php",
+        "endpoint": "/index.php",
+        "status_code": 200,
+        "content_type": "text/html; charset=UTF-8"
+      },
+      {
+        "url": "http://testphp.vulnweb.com/admin",
+        "endpoint": "/admin",
+        "status_code": 200,
+        "content_type": "text/html"
+      }
+    ],
+    "basic_info": {
+      "title": "Home of Acunetix Art",
+      "forms": 1,
+      "links": 26,
+      "technologies": [
+        "Nginx",
+        "PHP"
+      ]
+    },
+    "analysis": {
+      "risk_level": "Critical",
+      "attack_vectors": [
+        "Database exploitation via SQL injection",
+        "Unauthorized actions via CSRF",
+        "Browser-based attacks (clickjacking, MIME sniffing)"
+      ],
+      "recommendations": [
+        "Implement prepared statements and input validation",
+        "Add CSRF tokens to all forms",
+        "Configure security headers (CSP, X-Frame-Options, etc.)"
+      ]
+    }
+  },
+  "vulnerabilities": [
+    {
+      "type": "SQL Injection",
+      "severity": "High",
+      "url": "http://testphp.vulnweb.com?id=' OR '1'='1",
+      "parameter": "id",
+      "payload": "' OR '1'='1",
+      "evidence": "SQL error in response"
+    },
+    {
+      "type": "SQL Injection",
+      "severity": "High",
+      "url": "http://testphp.vulnweb.com?user=' OR '1'='1",
+      "parameter": "user",
+      "payload": "' OR '1'='1",
+      "evidence": "SQL error in response"
+    },
+    {
+      "type": "SQL Injection",
+      "severity": "High",
+      "url": "http://testphp.vulnweb.com?search=' OR '1'='1",
+      "parameter": "search",
+      "payload": "' OR '1'='1",
+      "evidence": "SQL error in response"
+    },
+    {
+      "type": "SQL Injection",
+      "severity": "High",
+      "url": "http://testphp.vulnweb.com?query=' OR '1'='1",
+      "parameter": "query",
+      "payload": "' OR '1'='1",
+      "evidence": "SQL error in response"
+    },
+    {
+      "type": "Missing Security Header",
+      "severity": "Medium",
+      "header": "X-Frame-Options",
+      "purpose": "Clickjacking protection",
+      "evidence": "Missing X-Frame-Options header"
+    },
+    {
+      "type": "Missing Security Header",
+      "severity": "Medium",
+      "header": "X-Content-Type-Options",
+      "purpose": "MIME sniffing protection",
+      "evidence": "Missing X-Content-Type-Options header"
+    },
+    {
+      "type": "Missing Security Header",
+      "severity": "Medium",
+      "header": "Content-Security-Policy",
+      "purpose": "XSS protection",
+      "evidence": "Missing Content-Security-Policy header"
+    },
+    {
+      "type": "Missing Security Header",
+      "severity": "Medium",
+      "header": "X-XSS-Protection",
+      "purpose": "XSS filtering",
+      "evidence": "Missing X-XSS-Protection header"
+    },
+    {
+      "type": "CSRF Vulnerability",
+      "severity": "Medium",
+      "form_number": 1,
+      "evidence": "Form without CSRF token"
+    }
+  ],
+  "recommendations": [
+    "Implement prepared statements and input validation",
+    "Add CSRF tokens to all forms",
+    "Configure security headers (CSP, X-Frame-Options, etc.)"
+  ],
+  "aegis_actions": []
+}

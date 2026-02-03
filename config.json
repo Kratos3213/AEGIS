@@ -1,0 +1,114 @@
+{
+  "framework": {
+    "name": "AEGIS",
+    "version": "1.0.0",
+    "description": "Autonomous Ethical Goal-driven Intelligent Simulator"
+  },
+  "agent": {
+    "id": "aegis-agent-001",
+    "name": "Default Agent",
+    "description": "Standard penetration testing agent",
+    "ethical_mode": true,
+    "max_runtime_hours": 24,
+    "check_interval_seconds": 30,
+    "log_level": "INFO"
+  },
+  "mission": {
+    "objectives": [
+      "Perform comprehensive network reconnaissance",
+      "Identify and assess system vulnerabilities",
+      "Test authentication and access controls",
+      "Evaluate security monitoring effectiveness",
+      "Generate detailed security assessment report"
+    ],
+    "target_scope": {
+      "networks": ["192.168.1.0/24"],
+      "domains": [],
+      "systems": [],
+      "exclude_targets": []
+    },
+    "constraints": {
+      "max_impact_level": "medium",
+      "business_hours_only": true,
+      "avoid_production": true,
+      "rate_limit_requests": 10,
+      "respect_robots_txt": true
+    }
+  },
+  "intelligence": {
+    "enabled": true,
+    "confidence_threshold": 0.8,
+    "learning_enabled": true,
+    "pattern_memory_size": 1000,
+    "threat_prediction": true,
+    "adaptive_tactics": true,
+    "intelligence_sources": [
+      "network_scanning",
+      "web_crawling",
+      "system_enumeration",
+      "log_analysis"
+    ]
+  },
+  "stealth": {
+    "evasion_level": "adaptive",
+    "natural_timing": {
+      "enabled": true,
+      "human_like_delays": true,
+      "business_hours_simulation": true,
+      "random_jitter": true,
+      "weekend_behavior": false
+    },
+    "traffic_generation": {
+      "enabled": true,
+      "mimic_normal_traffic": true,
+      "background_noise": true,
+      "camouflage_packets": true
+    },
+    "secure_communication": {
+      "enabled": true,
+      "encryption": "AES-256",
+      "obfuscation": true,
+      "proxy_usage": false
+    },
+    "forensic_cleanup": {
+      "enabled": true,
+      "log_cleanup": true,
+      "artifact_removal": true,
+      "memory_wiping": true
+    }
+  },
+  "reporting": {
+    "enabled": true,
+    "real_time_updates": true,
+    "report_formats": ["json", "html", "pdf"],
+    "include_findings": true,
+    "include_recommendations": true,
+    "include_evidence": true,
+    "anonymize_data": false,
+    "output_directory": "./reports"
+  },
+  "notifications": {
+    "enabled": false,
+    "alert_on_findings": true,
+    "alert_levels": ["critical", "high"],
+    "email_notifications": {
+      "enabled": false,
+      "smtp_server": "",
+      "recipients": []
+    },
+    "webhook_notifications": {
+      "enabled": false,
+      "url": "",
+      "headers": {}
+    }
+  },
+  "advanced": {
+    "multi_threading": true,
+    "max_threads": 5,
+    "memory_limit_mb": 512,
+    "cpu_limit_percent": 50,
+    "network_timeout_seconds": 30,
+    "retry_attempts": 3,
+    "debug_mode": false
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "aegis_report": {
+    "agent_id": "Test-Agent",
+    "mission_completed": true,
+    "execution_time": "2026-02-03T12:00:00",
+    "final_status": {
+      "status": "completed"
+    }
+  },
+  "scan_summary": {
+    "target": "test.example.com",
+    "scan_type": "Test Scan",
+    "total_vulnerabilities": 2,
+    "intelligence_gathered": 5,
+    "risk_assessment": "Medium"
+  },
+  "vulnerabilities": [
+    {
+      "type": "Test Vuln 1",
+      "severity": "High",
+      "description": "Test vulnerability"
+    },
+    {
+      "type": "Test Vuln 2",
+      "severity": "Medium",
+      "description": "Another test"
+    }
+  ],
+  "recommendations": [
+    "Fix the issues",
+    "Test regularly"
+  ]
+}

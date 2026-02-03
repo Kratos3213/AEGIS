@@ -1,0 +1,169 @@
+# AEGIS Framework Requirements
+# Autonomous Ethical Goal-driven Intelligent Simulator
+
+# Core Python Libraries
+psutil>=5.9.0          # System and process utilities
+scapy>=2.5.0           # Network packet manipulation
+cryptography>=41.0.0   # Cryptographic operations
+requests>=2.31.0       # HTTP requests for intelligence gathering
+beautifulsoup4>=4.12.0 # HTML parsing for web intelligence
+
+# Machine Learning & AI (Phase 1 & 2)
+torch>=2.0.0           # PyTorch for AI framework
+stable-baselines3>=2.0.0  # Reinforcement learning
+gymnasium>=0.29.0      # RL environments (replaces gym)
+fastapi>=0.104.0       # Backend framework
+uvicorn>=0.24.0        # ASGI server for FastAPI
+pydantic>=2.5.0        # Data validation
+
+# Phase 2: Intelligence Additions
+scikit-learn>=1.3.0    # Machine learning algorithms for behavior modeling
+# spacy>=3.7.0          # NLP for report generation (commented for compatibility)
+# pyarrow>=14.0.0       # Apache Arrow for efficient data handling (commented for compatibility)
+
+# Phase 3: Stealth & Evasion Additions
+scapy>=2.5.0           # Custom packet crafting for traffic mimicry
+pycryptodome>=3.19.0   # Cryptographic operations for secure communications
+schedule>=1.2.0        # Job scheduling for timing control
+apscheduler>=3.10.0    # Advanced Python Scheduler for circadian rhythms
+
+# Communication
+grpcio>=1.59.0         # gRPC for inter-agent communication
+grpcio-tools>=1.59.0   # gRPC tools for code generation
+
+# Database
+psycopg2-binary>=2.9.0  # PostgreSQL adapter
+sqlalchemy>=2.0.0      # ORM for database operations
+
+# Additional AI/ML
+numpy>=1.24.0          # Numerical computing
+pandas>=2.0.0          # Data analysis and manipulation
+
+# Natural Language Processing
+nltk>=3.8.1            # Natural language toolkit
+
+# Network & Security
+paramiko>=3.3.0        # SSH client for secure connections
+
+# Development & Testing
+pytest>=7.4.0          # Testing framework
+pytest-cov>=4.1.0      # Coverage reporting
+
+# Phase 4: Enterprise Integration & Scale Additions
+# Cloud & Orchestration
+kubernetes>=28.1.0     # Kubernetes Python client
+docker>=6.1.0          # Docker SDK for Python
+
+# Monitoring & Observability
+prometheus-client>=0.19.0  # Prometheus metrics client
+grafana-api>=1.0.3     # Grafana API client
+
+# Distributed Storage
+minio>=7.2.0           # MinIO client for object storage
+boto3>=1.34.0          # AWS SDK for S3-compatible storage
+
+# API Gateway & Management
+kong-python>=0.6.0     # Kong API Gateway client
+
+# Enterprise Features
+celery>=5.3.0          # Distributed task queue
+redis>=5.0.0           # Redis for caching and message broker
+pymongo>=4.6.0         # MongoDB client for multi-tenant data
+elasticsearch>=8.11.0  # Elasticsearch for advanced search and analytics
+
+# Security & Compliance
+pyjwt>=2.8.0           # JSON Web Tokens for authentication
+oauthlib>=3.2.0        # OAuth library for enterprise auth
+python-multipart>=0.0.6  # Multipart form data for file uploads
+
+# Scalability & Performance
+gunicorn>=21.2.0       # WSGI HTTP Server for production deployment
+gevent>=23.9.0         # Coroutine-based networking library
+aiofiles>=23.2.0       # Async file operations
+
+# Enterprise Reporting
+reportlab>=4.0.0       # PDF generation for compliance reports
+jinja2>=3.1.0          # Template engine for report generation
+xlsxwriter>=3.1.0      # Excel file generation
+
+# Integration APIs
+httpx>=0.25.0          # Async HTTP client for API integrations
+pydantic-settings>=2.1.0  # Settings management for enterprise config
+
+# Phase 5: AI Enhancement Additions (Advanced ML/AI capabilities)
+transformers>=4.21.0    # Hugging Face transformers for advanced NLP
+torchvision>=0.15.0     # PyTorch vision for computer vision tasks
+torchaudio>=2.0.0       # PyTorch audio processing
+accelerate>=0.20.0      # Accelerated training and inference
+datasets>=2.14.0        # Hugging Face datasets for ML training
+evaluate>=0.4.0         # Model evaluation metrics
+optuna>=3.2.0           # Hyperparameter optimization
+ray>=2.6.0              # Distributed computing for ML
+xgboost>=1.7.0          # Gradient boosting for tabular data
+lightgbm>=4.0.0         # Light gradient boosting
+catboost>=1.2.0         # Categorical boosting
+shap>=0.42.0            # SHAP values for model interpretability
+lime>=0.2.0.1           # LIME for model explanations
+captum>=0.6.0           # PyTorch model interpretability
+onnx>=1.14.0            # Open Neural Network Exchange for model deployment
+onnxruntime>=1.15.0     # ONNX runtime for inference
+tensorflow>=2.13.0      # TensorFlow for additional ML capabilities
+tensorboard>=2.13.0     # TensorBoard for experiment tracking
+wandb>=0.15.0           # Weights & Biases for ML experiment tracking
+mlflow>=2.7.0           # MLflow for model lifecycle management
+dvc>=3.0.0              # Data Version Control for ML datasets
+kubeflow>=1.8.0         # Kubeflow for ML pipelines on Kubernetes
+
+# Phase 6: Threat Intelligence Additions (External threat feed integration)
+stix2>=3.0.0            # STIX 2.x for threat intelligence sharing
+taxii2-client>=2.3.0    # TAXII 2.x client for threat feed access
+misp>=2.4.170           # MISP threat sharing platform client
+otx-python>=1.5.0       # AlienVault OTX API client
+shodan>=1.29.0          # Shodan API for internet-wide scanning data
+censys>=2.2.0           # Censys API for internet scan data
+virustotal-api>=1.1.0   # VirusTotal API client
+abuseipdb>=0.6.0        # AbuseIPDB API client
+ipinfo>=5.0.0           # IP geolocation and threat intelligence
+greynoise>=2.0.0        # GreyNoise API for internet scanner intelligence
+threatminer>=1.0.0      # ThreatMiner API client
+urlscanio>=1.0.0        # urlscan.io API for URL analysis
+hybrid-analysis>=1.0.0  # Hybrid Analysis API for malware analysis
+malshare>=1.0.0         # MalShare API for malware samples
+threatfox>=1.0.0        # ThreatFox API for IOCs
+feodo-tracker>=1.0.0    # Feodo Tracker for botnet C2 servers
+sslbl>=1.0.0            # SSL Blacklist API
+phishtank>=1.0.0        # PhishTank API for phishing URLs
+openphish>=1.0.0        # OpenPhish API for phishing intelligence
+blocklist-de>=1.0.0     # Blocklist.de API for attack data
+dshield>=1.0.0          # DShield API for firewall logs
+spamhaus>=1.0.0         # Spamhaus API for DNSBL and reputation
+talos-intelligence>=1.0.0  # Cisco Talos Intelligence API
+emerging-threats>=1.0.0   # Emerging Threats API for signatures
+et-open>=1.0.0          # ET Open API for threat intelligence
+
+# Additional AI/ML Infrastructure
+faiss-cpu>=1.7.0        # Facebook AI Similarity Search for vector search
+annoy>=1.17.0           # Approximate Nearest Neighbors for efficient search
+hnswlib>=0.7.0          # Hierarchical Navigable Small World for ANN
+pymilvus>=2.3.0         # Milvus vector database client
+weaviate-client>=3.25.0 # Weaviate vector database client
+pinecone-client>=2.2.0  # Pinecone vector database client
+qdrant-client>=1.6.0    # Qdrant vector database client
+chromadb>=0.4.0         # ChromaDB for AI applications
+sentence-transformers>=2.2.0  # Sentence transformers for text embeddings
+openai>=1.0.0           # OpenAI API client for advanced AI capabilities
+anthropic>=0.7.0        # Anthropic Claude API client
+cohere>=4.0.0           # Cohere API for text generation
+huggingface-hub>=0.16.0 # Hugging Face Hub for model management
+
+# Threat Intelligence & Analytics
+networkx>=3.1          # Graph analysis for threat correlation
+scikit-learn>=1.3.0    # Machine learning for threat analytics
+numpy>=1.24.0          # Numerical computing
+
+# Development & Testing
+black>=23.0.0          # Code formatting
+flake8>=6.0.0          # Linting
+
+# For Linux
+# python-apt>=2.4.0     # Package management on Debian/Ubuntu
